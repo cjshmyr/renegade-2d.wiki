@@ -1,8 +1,8 @@
 # 1.1.0
 ### All Mods
 - **Beacons** - No longer crash the game when planted
-- **Credit rewards for damaging enemies** - Rewards were adjusted to provide less credits overall. It can be adjusted with a temporary lobby setting for fine tuning of later releases.
-- **Credit rewards for killing enemies** - Rewards were reworked to reward a player with 10% of a unit's value when it's destroyed. Free units will reward $10 when killed. Buildings and beacons still provide $300 when destroyed.
+- **Credit rewards for damaging units/structures** - Rewards were adjusted to provide less credits overall. It can be adjusted with a temporary lobby setting for fine tuning of later releases.
+- **Credit rewards for killing units/structures** - Rewards were reworked to reward a player with 10% of a unit's value when it's destroyed. Free units will reward $10 when killed. Buildings and beacons still provide $300 when destroyed.
 
 ### Tiberian Dawn
 - **All buildings (except Guard Towers and Turrets)** - Health slightly decreased
